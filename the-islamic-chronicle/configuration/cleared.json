@@ -1,0 +1,6 @@
+{
+  "_note": "Only the owner's decision adds entries. Empty means nothing is cleared. audio: {\"<sha256>\": {\"what\":..., \"licence\":..., \"cleared_by\":...}}; translations: {\"<edition name>\": {...}}; arabic_text: path to a licensed 'surah|ayah|text' file.",
+  "audio": {},
+  "translations": {},
+  "arabic_text": null
+}

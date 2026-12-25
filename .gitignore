@@ -1,0 +1,7 @@
+.env
+*.token
+*secret*.json
+client_secret*
+__pycache__/
+node_modules/
+the-islamic-chronicle/brand/logos/reference/
